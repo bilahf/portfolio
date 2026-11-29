@@ -3,6 +3,13 @@ import { useLanguage } from '../i18n/LanguageContext'
 import { profile } from '../data/profile'
 import BrandIcon from './BrandIcon'
 import SectionHeading from './SectionHeading'
+import {
+  ArrowUpRight,
+  Mail,
+  MapPin,
+  Send,
+  GraduationCap,
+} from 'lucide-react'
 
 /** Section Contact — tanpa backend, tombol email memakai mailto. */
 export default function Contact() {
@@ -31,6 +38,13 @@ export default function Contact() {
       href: profile.linkedin,
       brand: 'linkedin',
     },
+    {
+  id: 'google-scholar',
+  label: 'Google Scholar',
+  value: profile.googleScholar.replace(/^https?:\/\/(www\.)?/, ''),
+  href: profile.googleScholar,
+  icon: GraduationCap,
+},
     {
       id: 'location',
       label: t.contact.location,
