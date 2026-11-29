@@ -519,6 +519,141 @@ export const projects = [
     },
   },
 
+
+// Customer Churn Analysis Dashboard
+// Customer Churn Analysis - Excel Case Study
+{
+  id: 'customer-churn-analysis',
+  title: 'Customer Churn Analysis - Excel Case Study',
+  category: 'data',
+  thumbnail: '/images/churn.jpg',
+  shortDescription:
+    'An Excel-based customer churn analysis project focused on identifying high-risk customer segments, examining churn drivers, and presenting business insights to support customer retention strategies.',
+  tech: [
+    'Microsoft Excel',
+    'PivotTable',
+    'PivotChart',
+    'Excel Formulas',
+    'COUNTIF',
+    'COUNTIFS',
+    'IF',
+    'Data Cleaning',
+    'Data Analysis',
+    'Data Visualization',
+  ],
+  details: {
+    overview:
+      'An analytical project based on the Databel telecommunications case study, using Microsoft Excel to explore customer churn patterns, identify high-risk customer segments, and analyze the main reasons behind customer attrition.',
+    problem:
+      'The company faces a customer churn rate of 26.86%, requiring further analysis to understand which customer segments are more likely to leave and what factors contribute to customer churn.',
+    objectives: [
+      'Calculate and examine the overall customer churn rate',
+      'Identify customer segments with the highest churn rates',
+      'Analyze churn patterns based on age and data consumption',
+      'Identify the main reasons contributing to customer churn',
+      'Provide insights to support customer retention strategies',
+    ],
+    features: [
+      'Customer churn rate calculation',
+      'Churn analysis by age group',
+      'Churn comparison based on data consumption',
+      'Customer churn reasons analysis',
+      'PivotTable summaries and PivotChart visualizations',
+    ],
+    role:
+      'Performed data preparation, customer segmentation, churn analysis, and data visualization using Microsoft Excel to identify patterns and communicate business insights.',
+    process: [
+      'Reviewing the Databel telecommunications customer dataset',
+      'Inspecting and organizing customer records in Microsoft Excel',
+      'Cleaning and preparing data for further analysis',
+      'Using Excel formulas such as COUNTIF and COUNTIFS to calculate customer counts and churn rates',
+      'Grouping customers into age segments using conditional formulas',
+      'Creating PivotTables to summarize churn patterns by customer characteristics',
+      'Using PivotCharts to visualize churn distribution and contributing factors',
+      'Interpreting the results to identify high-risk customer segments',
+    ],
+    challenges: [
+      'Identifying customer segments with the highest churn rates',
+      'Comparing churn patterns across different customer characteristics',
+      'Turning summarized customer data into actionable business insights',
+    ],
+    results: [
+      'Identified an overall customer churn rate of 26.86%.',
+      'Found that competitor-related factors, including better offers and better devices, were major reasons for customer churn.',
+      'Identified senior customers as a high-risk segment, with a churn rate of approximately 44%.',
+      'Found that customers with monthly data consumption below 5 GB were more vulnerable to churn.',
+      'Provided analytical insights to support more competitive pricing, bundling, and targeted customer retention strategies.',
+    ],
+    repo: null,
+    demo: null,
+  },
+},
+// ASEAN COVID-19 Data Analysis Dashboard
+{
+  id: 'asean-covid19-analysis-dashboard',
+  title: 'ASEAN COVID-19 Data Analysis Dashboard',
+  category: 'data',
+  thumbnail: '/images/sap.jpg',
+  shortDescription:
+    'An interactive SAP Analytics Cloud dashboard designed to explore COVID-19 trends across ASEAN countries through country-level comparisons, testing statistics, and time-series visualizations.',
+  tech: [
+    'SAP Analytics Cloud',
+    'Data Modeling',
+    'Data Visualization',
+    'Business Intelligence',
+    'Time-Series Analysis',
+    'Data Exploration',
+  ],
+  details: {
+    overview:
+      'A data analysis and visualization project developed as part of ASEAN Data Science Explorers 2026 using SAP Analytics Cloud. The dashboard presents COVID-19 statistics across ASEAN countries to explore differences in new cases, testing activity, and changes in pandemic trends over time.',
+    problem:
+      'COVID-19 statistics across ASEAN countries need to be organized and visualized to make country-level comparisons and changes in pandemic trends easier to understand.',
+    objectives: [
+      'Compare new COVID-19 cases across ASEAN countries',
+      'Explore COVID-19 testing distribution by country',
+      'Monitor new case trends over time',
+      'Present pandemic statistics through interactive visualizations',
+    ],
+    features: [
+      'New COVID-19 cases comparison by country',
+      'COVID-19 testing statistics by country',
+      'Time-series visualization of new cases',
+      'Date-range filtering and trend exploration',
+      'Combined visualization of selected COVID-19 indicators',
+    ],
+    role:
+      'Worked with COVID-19 data in SAP Analytics Cloud to explore country-level statistics, analyze trends, and organize findings into an interactive analytical dashboard.',
+    process: [
+      'Exploring the COVID-19 dataset covering ASEAN countries',
+      'Preparing and organizing data for analysis in SAP Analytics Cloud',
+      'Creating visual comparisons of new cases across countries',
+      'Visualizing new COVID-19 testing statistics by location',
+      'Building time-series charts to examine changes in daily new cases',
+      'Arranging charts and indicators into a structured analytical story',
+      'Exploring dashboard filters to compare data across locations and periods',
+    ],
+    challenges: [
+      'Organizing multiple COVID-19 indicators into meaningful visualizations',
+      'Comparing statistics across countries with different data distributions',
+      'Presenting time-based data in a clear and understandable format',
+    ],
+    results: [
+      'Created a SAP Analytics Cloud dashboard presenting COVID-19 statistics across ASEAN countries.',
+      'Visualized new cases by country, with Indonesia showing the highest displayed value at 1,632,248.',
+      'Compared testing activity across countries, with the Philippines showing the highest displayed value at 10,646,366.',
+      'Presented new COVID-19 case trends over the July 2020–July 2021 period.',
+      'Developed practical experience in data exploration, visualization, and business intelligence using SAP Analytics Cloud.',
+    ],
+    repo: null,
+    demo: null,
+  },
+},
+
+
+
+
+
   // 11. Cloud Media Server Deployment
   {
     id: 'cloud-media-server',
