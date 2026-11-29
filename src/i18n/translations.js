@@ -37,7 +37,7 @@ export const translations = {
       online: 'SYSTEM ONLINE',
       photoAlt: 'Profile photo',
       statsLabel: 'Core focus',
-      stats: ['Software Development', 'AI & Automation', 'IoT & Robotics'],
+      stats: ['Software Development', 'AI & Automation', 'IoT & Robotics', 'Data & Analytics'],
       statusLabel: 'Status',
       statusValue: 'Open to opportunities',
     },
