@@ -168,7 +168,7 @@ export const translations = {
       online: 'SISTEM AKTIF',
       photoAlt: 'Foto profil',
       statsLabel: 'Fokus utama',
-      stats: ['Pengembangan Perangkat Lunak', 'AI & Otomasi', 'Analitik Data'],
+      stats: ['Pengembangan Perangkat Lunak', 'AI & Otomasi', 'IoT & Robotik', 'Analitik Data'],
       statusLabel: 'Status',
       statusValue: 'Terbuka untuk peluang',
     },

@@ -12,7 +12,7 @@ export const profile = {
   // Foto profil.
   // GANTI FOTO: taruh file bernama "profile.png" (PNG transparan) di folder `public/`.
   // Selama file tersebut belum ada, website otomatis menampilkan frame HUD + inisial nama.
-  photo: '/fit.jpg',
+  photo: '/images/fit.jpg',
 
   // Inisial untuk fallback foto (dipakai jika profile.png belum ada)
   initials: ' N.F',
