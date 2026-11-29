@@ -40,7 +40,7 @@ export default function Contact() {
     },
     {
   id: 'google-scholar',
-  label: 'Google Scholar',
+  label: t.contact.googleScholar,
   value: profile.googleScholar.replace(/^https?:\/\/(www\.)?/, ''),
   href: profile.googleScholar,
   icon: GraduationCap,
