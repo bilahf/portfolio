@@ -26,7 +26,7 @@ export const profile = {
   // GANTI: URL profil LinkedIn Anda
   linkedin: 'https://www.linkedin.com/in/bilahf', // TODO: ganti dengan LinkedIn asli
 
-  googleScholar: 'https://scholar.google.com/citations?user=jPaTC8MAAAAJ&hl=en',
+  // googleScholar: 'https://scholar.google.com/citations?user=jPaTC8MAAAAJ&hl=en',
 
   // GANTI: lokasi Anda
   location: 'Kec.Manyar, Kab.Gresik, East Java, Indonesia', // TODO: sesuaikan
